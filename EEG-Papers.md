@@ -1,5 +1,6 @@
 ## Motor-Applied EEG
 [Motor Imagery Teleoperation of a Mobile Robot Using a Low-Cost Brain-Computer Interface for Multi-Day Validation](https://arxiv.org/pdf/2412.08971) (2025)
+
 Imagine raise left/right arm, move feat, or rest to move quadruped left/right/forward/backward
 
 [LGL-BCI: A Motor-Imagery-Based Brain–Computer Interface with Geometric Learning](https://arxiv.org/pdf/2310.08051) (2025)
