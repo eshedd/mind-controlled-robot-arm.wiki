@@ -19,11 +19,11 @@ EEG predicting EMG ground truth for arm(?)
 
 Claim "phase-locking value and magnitude-squared coherence" features beat out "amplitude or phase of recording signals" features for hand control
 
-[An Investigation on Non-Invasive Brain-Computer Interfaces: Emotiv Epoc+ Neuroheadset and Its Effectiveness](https://arxiv.org/pdf/2207.06914)
+[An Investigation on Non-Invasive Brain-Computer Interfaces: Emotiv Epoc+ Neuroheadset and Its Effectiveness] (2021)(https://arxiv.org/pdf/2207.06914)
 
 Worth checking out for in-depth Emotiv review(?)
 
-[A Single Subject Machine Learning Based Classification of Motor Imagery EEGs](https://arxiv.org/pdf/2508.21724)
+[A Single Subject Machine Learning Based Classification of Motor Imagery EEGs](https://arxiv.org/pdf/2508.21724) (2025)
 
 Probably simpler version of MI quadruped Caltech paper
 
