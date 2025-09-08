@@ -31,6 +31,8 @@ Probably simpler version of MI quadruped Caltech paper
 
 SSL for MI(?) Blocked access :(
 
+[Deep Learning Techniques for Classification of Electroencephalogram (EEG) Motor Imagery (MI) Signals: A Review](https://www.researchgate.net/publication/353327259_Deep_Learning_Techniques_for_Classification_of_Electroencephalogram_EEG_Motor_Imagery_MI_Signals_A_Review) (2023)
+
 ## Learning on EEG signal
 [Self-supervised Learning for Electroencephalogram: A Systematic Survey](https://arxiv.org/pdf/2401.05446) (2024)
 
