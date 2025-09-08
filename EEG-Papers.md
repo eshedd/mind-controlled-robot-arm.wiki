@@ -53,5 +53,7 @@ Similar to above but maybe less sophisticated with usage of VAE(?)
 Insights for learning from EEG (how to preprocess), touches on MI and other tasks
 
 
+[FUNDAMENTALS OF EEG MEASUREMENT](http://www.edumed.org.br/cursos/neurociencia/MethodsEEGMeasurement.pdf) (2002)
+
 EEG Contest:
 https://eeg2025.github.io/ ([Paper](https://arxiv.org/pdf/2506.19141))
