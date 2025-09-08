@@ -59,3 +59,6 @@ Insights for learning from EEG (how to preprocess), touches on MI and other task
 
 EEG Contest:
 https://eeg2025.github.io/ ([Paper](https://arxiv.org/pdf/2506.19141))
+
+
+<img width="1097" height="622" alt="image" src="https://github.com/user-attachments/assets/29a1261f-031a-4774-9906-869f4e82f0c2" />
