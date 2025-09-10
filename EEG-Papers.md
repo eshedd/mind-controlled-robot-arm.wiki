@@ -59,3 +59,5 @@ Insights for learning from EEG (how to preprocess), touches on MI and other task
 
 EEG Contest:
 https://eeg2025.github.io/ ([Paper](https://arxiv.org/pdf/2506.19141))
+
+MOABB (Mother of all bci benchmarks): https://moabb.neurotechx.com/docs/paper_results.html
